@@ -1,0 +1,43 @@
+form {
+  max-width: 400px;
+  padding: 20px;
+}
+
+.form-row {
+  margin-bottom: 12px;
+  display: flex;
+  flex-direction: column;
+}
+
+label {
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+input {
+  padding: 6px 10px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+}
+
+.buttons {
+  margin-top: 16px;
+}
+
+button {
+  padding: 6px 14px;
+  margin-right: 8px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+button[type='submit'] {
+  background: #1976d2;
+  color: white;
+}
+
+button[type='button'] {
+  background: #777;
+  color: white;
+}

@@ -1,0 +1,70 @@
+# -------------------------
+# .NET / ASP.NET Core
+# -------------------------
+bin/
+obj/
+*.log
+*.user
+*.vs/
+*.swp
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Build results
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Bb]uild/
+[Bb]uilds/
+
+# EF Core Migrations snapshot ignore (optional)
+# Migrations/*ModelSnapshot.cs
+
+# Local DB files (optional)
+*.db
+*.db-wal
+*.db-shm
+
+# Visual Studio Cache
+.vs/
+
+# Rider / JetBrains
+.idea/
+*.DotSettings.user
+
+# -------------------------
+# Angular / Node.js
+# -------------------------
+# Node modules
+node_modules/
+
+# Build output
+dist/
+dist-ssr/
+out-tsc/
+.angular/
+
+# Environment variables
+src/environments/*.ts
+!src/environments/environment.ts
+
+# Logs
+npm-debug.log
+yarn-debug.log
+yarn-error.log
+pnpm-debug.log
+lerna-debug.log
+
+# Temporary files
+.tmp/
+temp/
+*.tmp
+
+# IDE folders
+.vscode/
+.DS_Store
+
+# Angular cache
+.angular/cache/
